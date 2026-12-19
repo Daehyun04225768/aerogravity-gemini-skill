@@ -73,3 +73,6 @@ install.sh              ~/.aerogravity/skills 로 설치
 
 ## 버전
 [CHANGELOG.md](CHANGELOG.md) 참고. 현재 **v1.0.1**.
+
+## 라이선스
+[MIT](LICENSE)
